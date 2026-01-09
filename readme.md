@@ -1,0 +1,1 @@
+moikka moi, tämä on testi "readme.md", koko repo on testi ja oleassa olomme on myös testi jumalalta
